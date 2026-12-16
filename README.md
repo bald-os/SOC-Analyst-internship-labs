@@ -6,7 +6,7 @@ A structured portfolio of hands-on cybersecurity lab exercises, log investigatio
 
 | Project | Topic | Status | Documentation |
 | :--- | :--- | :--- | :--- |
-| **Project 01** | Authentication Log Analysis (Linux `auth.log` & Windows Event Logs) | ✅ Completed | [View Folder](./Project-01-Log-Analysis) |
+| **Project 01** | Authentication Log Analysis (Linux `auth.log` & Windows Event Logs) | ✅ Completed | [View Folder](./project-01-log-analysis) |
 | **Project 02** | Upcoming Lab | ⏳ In Progress | — |
 | **Project 03** | Upcoming Lab | ⏳ Upcoming | — |
 | **Project 04** | Upcoming Lab | ⏳ Upcoming | — |
