@@ -54,7 +54,7 @@ On modern Debian/Kali Linux builds that default to `systemd-journald`, `rsyslog`
 4. Enter `4624, 4625, 4672, 4720` in the **Includes/Excludes Event IDs** box and click **OK**.
 
 ### Evidence Screenshot (Windows Event Viewer)
-![Windows Event Viewer Filtered Security Logs](./screenshots/02-windows-event-viewer.png)
+![Windows Event Viewer Filtered Security Logs](./screenshots/02-windows event viewer.png)
 
 ---
 
