@@ -84,7 +84,7 @@ indicate brute-force guessing or password spraying. |
 3. Queried `/var/log/auth.log` using `grep` and `tail` to confirm all 10 failed authentication events were captured chronologically (`MITRE ATT&CK T1110 – Brute Force`).
 
 ### Evidence Screenshot (Linux `/var/log/auth.log`)
-![Linux 10 Failed Login Attempts in auth.log](./screenshots/01-linux-auth-log.png)
+![Linux 10 Failed Login Attempts in auth.log](./screenshots/01-linux auth log.png)
 
 ---
 
